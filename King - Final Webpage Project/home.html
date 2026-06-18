@@ -1,0 +1,126 @@
+<! DOCTYPE html>
+<head>
+	<title>Ethical Dilemma - Hacking Computer Systems</title>
+	<link REL="stylesheet" TYPE="text/css" HREF="CSS&images/page.css">
+	<style>
+	ul {
+		list-style-type: none;
+		margin: 0;
+		padding: 0;
+		overflow: hidden;
+		background-color: #333;
+	}
+
+	li {
+		float: left;
+	}
+
+	li a, .dropbtn {
+		display: inline-block;
+		color: white;
+		text-align: center;
+		padding: 14px 16px;
+		text-decoration: none;
+	}
+
+	li a:hover, .dropdown:hover .dropbtn {
+		background-color: #111;
+	}
+
+	.dropdown {
+		display: inline-block;
+	}
+
+	.dropdown-content {
+		display: none;
+		position: absolute;
+		background-color: #f9f9f9;
+		min-width: 160px;
+		box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+	}
+
+	.dropdown-content a {
+		color: black;
+		padding: 12px 16px;
+		text-decoration: none;
+		display: block;
+	}
+
+	.dropdown-content a:hover {background-color: #f1f1f1}
+
+	.dropdown:hover .dropdown-content {
+		display: block;
+	}
+	</style>
+</head>
+<body>
+	<nav class="navbar navbar-inverse">
+			<div class="container-fluid">
+				<div class="navbar-header">
+					<a class="navbar-brand" href="#"><center><img src="CSS&images/THD.png"><center></a>
+			</div>
+			<ul>
+				<li><a class="active" href="home.html">Home</a></li>
+				<li><div class="dropdown">
+					<a href="#" class="dropbtn">White Hat Hacking</a>
+					<div class="dropdown-content">
+						<a href="whh1.html">Hacking for Testing</a>
+						<a href="whh2.html">Thinking Like a Hacker</a>
+						<a href="whh3.html">Making the Code Better</a>
+					</div>
+				</div></li>
+				<li><div class="dropdown">
+					<a href="#" class="dropbtn">Black Hat Hacking</a>
+					<div class="dropdown-content">
+						<a href="bhh1.html">Taking Private Info</a>
+						<a href="bhh2.html">Stealing</a>
+						<a href="bhh3.html">Changing Websites</a>
+					</div>
+				</div></li>
+				<li><a class="active" href="sources.html">Sources</a></li>
+			</ul>
+	</nav>
+	<script type="text/javascript">
+
+	var slideimages = new Array() // create new array to preload images
+	slideimages[0] = new Image() // create new instance of image object
+	slideimages[0].src = "CSS&images/white-hat-vs-black-hat.jpg" // set image src property to image path, preloading image in the process
+	slideimages[1] = new Image()
+	slideimages[1].src = "CSS&images/Hacker.png"
+	slideimages[2] = new Image()
+	slideimages[2].src = "CSS&images/Collage.jpg"
+
+	</script>
+	<hr>
+	<div style="border:3px solid #000000; background-color:#ffffff; color:#000000;  -moz-box-shadow: 0 0 10px 3px #000000; -webkit-box-shadow: 0 0 10px 3px #000000; box-shadow: 0 0 10px 3px #000000; padding:10px; padding-bottom:15px; background-color:#ffffff;">
+	<div style="border:3px solid #000000; background-color:#B0A564; color:#000000; -moz-box-shadow: 0 0 10px 3px #000000; -webkit-box-shadow: 0 0 10px 3px #000000; box-shadow: 0 0 10px 3px #000000; padding:10px; padding-bottom:15px; background-color:#B0A564; background-image:-moz-linear-gradient(top, lightgreen 25%, green 75%); background-image:-webkit-gradient(linear, 0% 0%, 0% 100%, color-stop(25%, lightgreen), color-stop(75%, green));">
+	<div style="font-size:225%; font-weight:bold; text-shadow: 2px 2px green; text-align:center; padding:3px; -moz-border-radius:3ex; border-radius:3ex;">Welcome to The Hacking Dilemma</div></div><br />
+		<center>		
+			<img src="CSS&images/white-hat-vs-black-hat.jpg" id="slide"; "CSS&images/Hacker.png"; "CSS&images/Collage.jpg" id="slide" />
+			<p>Hacking is commonly seen as a bad activity, but what a lot of people don't realize is that hacking can also be used for good. So since hacking is controversial, it has become an ethical dilemma to whether or not someone should do it or not. What this site shall explain is how hacking can be used for good (<em>White Hat</em>), and for bad (<em>Black Hat</em>). For information on the two types of hacking, hover over the navigation bar at the top to see three examples of each type of hacking.</p>
+		</center>
+	<script type="text/javascript">
+
+	//variable that will increment through the images
+	var step=0
+
+	function slideit(){
+	 //if browser does not support the image object, exit.
+	 if (!document.images)
+	  return
+	 document.getElementById('slide').src = slideimages[step].src
+	 if (step<2)
+	  step++
+	 else
+	  step=0
+	 //call function "slideit()" every 2.5 seconds
+	 setTimeout("slideit()",2500)
+	}
+
+	slideit()
+
+	</script>
+	<hr>
+	<center><img src="CSS&images/Rollover.png" onmouseover="this.src='CSS&images/Hacker definition.jpg'" onmouseout="this.src='CSS&images/Rollover.png'" /></center>
+	
+	

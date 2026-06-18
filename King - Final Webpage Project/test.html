@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<script type="text/javascript">
+
+var slideimages = new Array() // create new array to preload images
+slideimages[0] = new Image() // create new instance of image object
+slideimages[0].src = "CSS&images/white-hat-vs-black-hat.jpg" // set image src property to image path, preloading image in the process
+slideimages[1] = new Image()
+slideimages[1].src = "CSS&images/Hacker definition.jpg"
+slideimages[2] = new Image()
+slideimages[2].src = "terminal.jpg"
+
+</script>
+			
+	</head>
+	
+	<body>
+	<h1>Hi mom</h1>
+	<img src="CSS&images/white-hat-vs-black-hat.jpg" id="slide"; "CSS&images/Hacker definition.jpg" id="slide" width="50%" height="50%" />
+		<script type="text/javascript">
+
+//variable that will increment through the images
+var step=0
+
+function slideit(){
+ //if browser does not support the image object, exit.
+ if (!document.images)
+  return
+ document.getElementById('slide').src = slideimages[step].src
+ if (step<2)
+  step++
+ else
+  step=0
+ //call function "slideit()" every 2.5 seconds
+ setTimeout("slideit()",2500)
+}
+
+slideit()
+
+</script>
+
+{| class="mainpage" style="width:100%; padding:5px; background: #C6DEFF; color:wHITE; border: 3px solid slateblue; -moz-border-radius:8px; -webkit-border-radius:8px; border-radius:8px; "
+|<div style=" text-align: center; padding: 0em; border-top-width: 2em; border-top-left-radius: 10em 10em; border-bottom-left-radius: 4em 4em; border-bottom-right-radius: 4em 4em; border-top-right-radius: 10em 10em; background-image: -webkit-linear-gradient(bottom, lavender 28%, skyblue 82%); border: 4px outset #00F; overflow: visible; font-family: Cooper Std Black; margin: auto; color:#FFF; font-size: {{{size|23px}}}; padding:5px;">'''Welcome to [[File:Wiki-wordmark.png]]!'''<br>The greatest '''Fairy Tail Role-Play''' that anyone is welcome to join! </div>
+|-
+|[[File:Fairy tail wallpapers.jpg|660px]]
+|-
+|<center>[[Mage|Mages]] | [[Guilds]] | [[Fiore]] | [[Magic Council]] | [[Magic]] </center>
